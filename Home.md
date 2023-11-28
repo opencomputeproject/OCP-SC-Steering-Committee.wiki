@@ -1,4 +1,5 @@
 # Welcome to the OCP Steering Committee wiki
+The ideals behind open sourcing is that everyone benefits when we share and work together. Any open source project is designed to promote sharing of design elements with peers and to help them understand and adopt those contributions. There is no purpose in sharing if all parties aren’t aligned with that philosophy. The IC will look beyond the contribution for evidence that the contributor is aligned with this philosophy. The contributors past and present actions are evidence of alignment and conviction to all the tenets.
 
 ## SC Members
 The members of the OCP IC Committee are:
