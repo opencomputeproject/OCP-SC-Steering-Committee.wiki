@@ -24,5 +24,7 @@ The OCP Steering Committee meets every 4 weeks.
 If you are not an SC member or an invited presenter you will not be emailed an invite to these meetings.
 
 To add it to your calendar you will need to do the following:
+
 1. Go to the OCP Calendars page at: http://opencompute.org/projects/projects-calendar/
+
 1. Click the 'copy to my calendar' link
