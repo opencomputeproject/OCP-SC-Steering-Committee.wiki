@@ -3,20 +3,21 @@ The ideals behind open sourcing is that everyone benefits when we share and work
 
 ## SC Members
 The members of the OCP IC Committee are:
-* Dharmesh Jani (Facebook) - Co-Chair
-* Jeff Catlin (Celestica) - Co-Chair
-* Jessica Gullbrand (Intel) Co-Chair
-* Justin Steadman (Rackspace) - Data Center Facility
-* John Leung (Intel) - Hardware Management
-* Jason Forrester (Target) - Networking
-* Dong Wei (ARM) - Open Systems Firmware
-* Steve Mills (Facebook) - Rack & Power
-* Andres Lagar-Cavilla (Google) - Security
-* Siamak Tavallaei (Google) - Server
-* Jason Adrian (Microsoft) -Storage
-* Eric Dahlen (Intel) - Sustainability
-* Craig White (Nokia) - Telco
-* Elad Wind (Nvidia) - TAP
+* Co-Chair : Dharmesh Jani (Meta)
+* Co-Chair : Jeff Catlin (Celestica)
+* Co-Chair : Jessica Gullbrand (Intel)
+* Cooling Environments : Steve Mills (Meta)
+* Datacenter Facility : Madhusudan Iyengar (Google)
+* Hardware Management : John Leung (Intel)
+* Networking : Xu Wang (Meta)
+* Open System Firmware : Dong Wei (ARM)
+* Rack &amp; Power : Gopa Parameswaran (Microsoft)
+* Security : Andres Lagar-Cavilla (Google)
+* Server : Greg Sellman (AMD)
+* Storage : Mike Allison (Samsung Electronics)
+* Sustainability : Shruti Sethi (Microsoft)
+* Telco : Craig White (Nokia)
+* Time Appliances Project : Elad Wind (NVIDIA)
 
 ## SC Meetings
 The OCP Steering Committee meets every 4 weeks.
